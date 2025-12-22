@@ -60,7 +60,7 @@ A powerful tool to upload multiple documents (**PDF, TXT, DOCX**), perform seman
 ### Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/llm_search_tool.git
+git clone [https://github.com/YOUR_USERNAME/llm_search_tool.git](https://github.com/rutikbj/LLM-Powered-Document-Search-Tool---DocuMind)
 cd llm_search_tool
 pip install -r requirements.txt
 ```
